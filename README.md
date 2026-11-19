@@ -1,14 +1,13 @@
 # 👋 Hi, I'm Meach Kimhab
 
-### 💻 Aspiring Frontend Developer | IT Engineering Student
+### 💻 Frontend Web Developer | IT Engineering Student
 
-I enjoy turning ideas into clean, functional, and user-friendly web experiences. I'm passionate about frontend development, continuous learning, and building practical projects that solve real problems.
+I enjoy turning ideas into clean, functional, and user-friendly web experiences. I'm passionate about frontend development, Web application, continuous learning, and building practical projects that solve real problems.
 
 - 🎓 Fourth-Year IT Engineering Student at Royal University of Phnom Penh (RUPP)
 - 🌱 Continuously learning and improving my web development skills
-- 🎨 Interested in creating responsive and user-friendly interfaces
-- 🚀 Working towards becoming a professional Frontend Developer
-- 🎯 Currently seeking a Web Developer Internship
+- 🎨 Interested in creating responsive, user-friendly interfaces and web application
+- 🚀 Working towards becoming a professional Web Developer
 
 ---
 
@@ -40,7 +39,7 @@ I believe the best way to improve is by building and practicing.
 - 🌐 **Web Development** — HTML, CSS, JavaScript, and Angular practice
 - ⚡ **TypeScript** — Strengthening programming fundamentals and OOP concepts
 - 🛒 **Tech Product Website** — Exploring modern web application development
-- 💡 **Personal Projects** — Applying new concepts through hands-on development
+- 💡 **Personal School Projects** — Applying new concepts through hands-on development
 
 Explore my repositories to see my learning journey and projects.
 
@@ -49,12 +48,8 @@ Explore my repositories to see my learning journey and projects.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kimh4b&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimh4b&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=kimh4b&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimh4b&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
 ---
