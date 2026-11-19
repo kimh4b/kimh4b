@@ -1,8 +1,12 @@
 # 👋 Hi, I'm Meach Kimhab
 
-### 💻 Frontend Web Developer | IT Engineering Student
+### 💻 IT Engineering Student
 
-I enjoy turning ideas into clean, functional, and user-friendly web experiences. I'm passionate about frontend development, Web application, continuous learning, and building practical projects that solve real problems.
+I enjoy turning ideas into clean, functional, and user-friendly web experiences. I'm passionate about Web development, Web application, continuous learning, and building practical projects that solve real problems.
+
+---
+
+## 🙋‍♂️ About me
 
 - 🎓 Fourth-Year IT Engineering Student at Royal University of Phnom Penh (RUPP)
 - 🌱 Continuously learning and improving my web development skills
@@ -11,30 +15,31 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 ---
 
+## 📚 Currently Learning
+
+- 🟨 **JavaScript** — ES5 and modern ES6+
+- 🔷 **TypeScript** — typed JavaScript and OOP concepts
+- 🅰️ **Angular** — modern frontend development
+- 🗄️ **Supabase** — database, auth, and storage
+- 🔌 **REST APIs** — connecting frontend to backend
+- 📱 **Responsive Design** — UI that works on all screen sizes
+- 🧩 **Full-Stack Web Development** — fundamentals
+  
+---
+
 ## 🛠️ Tech Stack & Tools
 
 **Frontend Development**
 
-[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular&theme=dark)](https://skillicons.dev)
+[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
 
 **Tools & Technologies**
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,nodejs&theme=dark)](https://skillicons.dev)
-
----
-
-## 📚 Currently Learning
-
-- TypeScript and advanced JavaScript concepts
-- Angular and modern frontend development
-- Responsive web design and UI development
-- Full-Stack Web Development fundamentals
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,nodejs,supabase,firebase&theme=dark)](https://skillicons.dev)
 
 ---
 
 ## 🚀 Featured Learning & Projects
-
-I believe the best way to improve is by building and practicing.
 
 - 🌐 **Web Development** — HTML, CSS, JavaScript, and Angular practice
 - ⚡ **TypeScript** — Strengthening programming fundamentals and OOP concepts
