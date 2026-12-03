@@ -21,6 +21,7 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 - 🔷 **TypeScript** — typed JavaScript and OOP concepts
 - 🅰️ **Angular** — modern frontend development
 - 🗄️ **Supabase** — database, auth, and storage
+- 🟢 **NestJS** — Backend development and REST APIs
 - 🔌 **REST APIs** — connecting frontend to backend
 - 📱 **Responsive Design** — UI that works on all screen sizes
 - 🧩 **Full-Stack Web Development** — fundamentals
@@ -31,31 +32,25 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 **Frontend Development**
 
-[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
+[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
 
-**Tools & Technologies**
+**Backend & Database**
 
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,nodejs,supabase,firebase&theme=dark)](https://skillicons.dev)
+[![Backend Skills](https://skillicons.dev/icons?i=nodejs,nestjs,supabase,firebase&theme=dark)](https://skillicons.dev)
 
----
+**Development Tools**
 
-## 🚀 Featured Learning & Projects
-
-- 🌐 **Web Development** — HTML, CSS, JavaScript, and Angular practice
-- ⚡ **TypeScript** — Strengthening programming fundamentals and OOP concepts
-- 🛒 **Tech Product Website** — Exploring modern web application development
-- 💡 **Personal School Projects** — Applying new concepts through hands-on development
-
-Explore my repositories to see my learning journey and projects.
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)](https://skillicons.dev)
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
-<p align="center">
+- 🌐 **Web Development Projects** — Practical web development projects using HTML, CSS, and JavaScript.
+- 🔷 **TypeScript** — Strengthening programming fundamentals and OOP concepts through exercises.
+- 🅰️ **Angular** — Building modern frontend applications using Angular, components, services, and routing.
+- 🛒 **WeOrder System** — Developing a web-based live comment to order management system with frontend and backend integration.
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimh4b&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
 
 ---
 
