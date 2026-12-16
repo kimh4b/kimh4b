@@ -46,10 +46,11 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 ## 🚀 Featured Projects
 
-- 🌐 **Web Development Projects** — Practical web development projects using HTML, CSS, and JavaScript.
-- 🔷 **TypeScript** — Strengthening programming fundamentals and OOP concepts through exercises.
-- 🅰️ **Angular** — Building modern frontend applications using Angular, components, services, and routing.
-- 🛒 **WeOrder System** — Developing a web-based live comment to order management system with frontend and backend integration.
+* 🌐 **[Personal Developer Portfolio](https://github.com/kimh4b/My-Portfolio.git)** — Modern designed portfolio website deployed on Vercel featuring self-introducing, skills, projects, educations and contact.
+* 🛒 **[WeOrder System](https://github.com/kimh4b/WeOrder-App)** — Web application live-comment-to-order management platform built with Angular, Tailwind CSS, and Supabase, automating real-time social media order capture.
+* ⭐ **[Restaurant Review & Feedback Platform](https://github.com/kimh4b/review-website)** — Web application that helps restaurant owners collect, organize, and monitor customer dining feedback through a clean, mobile-friendly interface.
+* 🅰️ **[Angular & TypeScript Coursework](https://github.com/kimh4b/SalaIT-Course)** — Daily frontend development combining SalaIT coursework and self-learning, focused on modern Angular architecture and strongly-typed TypeScript programming.
+
 
 
 ---
