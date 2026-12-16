@@ -36,7 +36,7 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 **Backend & Database**
 
-[![Backend Skills](https://skillicons.dev/icons?i=nodejs,nestjs,supabase,firebase&theme=dark)](https://skillicons.dev)
+[![Backend Skills](https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,supabase,firebase&theme=dark)](https://skillicons.dev)
 
 **Development Tools**
 
@@ -57,7 +57,7 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 ## 🎯 My Goal
 
-To become a skilled Frontend Developer by continuously improving my technical skills, creating meaningful projects, and gaining real-world experience.
+To become a skilled Web Developer by continuously improving my technical skills, creating meaningful projects, and gaining real-world experience.
 
 ## 💭 My Mindset
 
