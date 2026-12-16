@@ -32,7 +32,7 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 **Frontend Development**
 
-[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
+[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
 
 **Backend & Database**
 
