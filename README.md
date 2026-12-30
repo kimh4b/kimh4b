@@ -32,11 +32,11 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 **Frontend Development**
 
-[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
+[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,nextjs,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
 
 **Backend & Database**
 
-[![Backend Skills](https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,supabase,firebase&theme=dark)](https://skillicons.dev)
+[![Backend Skills](https://skillicons.dev/icons?i=nodejs,nestjs,supabase,firebase&theme=dark)](https://skillicons.dev)
 
 **Development Tools**
 
@@ -48,7 +48,7 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 
 * 🌐 **[Personal Developer Portfolio](https://github.com/kimh4b/My-Portfolio.git)** — Modern designed portfolio website deployed on Vercel featuring self-introducing, skills, projects, educations and contact.
 * 🛒 **[WeOrder System](https://github.com/kimh4b/WeOrder-App)** — Web application live-comment-to-order management platform built with Angular, Tailwind CSS, and Supabase, automating real-time social media order capture.
-* ⭐ **[Restaurant Review & Feedback Platform](https://github.com/kimh4b/review-website)** — Web application that helps restaurant owners collect, organize, and monitor customer dining feedback through a clean, mobile-friendly interface.
+* ⭐ **[Feedback Platform](https://github.com/kimh4b/review-website)** — Web application that helps business owners collect, organize, and monitor customer experience feedback through a clean, mobile-friendly interface.
 * 🅰️ **[Angular & TypeScript Coursework](https://github.com/kimh4b/SalaIT-Course)** — Daily frontend development combining SalaIT coursework and self-learning, focused on modern Angular architecture and strongly-typed TypeScript programming.
 
 
