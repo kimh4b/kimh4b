@@ -10,7 +10,7 @@ I enjoy turning ideas into clean, functional, and user-friendly web experiences.
 - 🌱 Continuously learning and improving my web development skills
 - 🎨 Interested in creating responsive, user-friendly interfaces and web application
 - 🚀 Working towards becoming a professional Web Developer
-- 
+
 ## 📚 Currently Learning
 
 - 🟨 **JavaScript** — ES5 and modern ES6+
